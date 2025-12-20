@@ -71,3 +71,8 @@ This project explores how natural finger movements can be accurately captured an
 // Calibration (tweak these based on your serial readings)
 float[] minVal = {2800, 2000, 2000, 2000, 2600};
 float[] maxVal = {3200, 3000, 2700, 3000, 3200};
+
+
+
+- Credit to BenTommyE for developing the 3D hand for processing
+https://github.com/BenTommyE/3D_Hand
